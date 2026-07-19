@@ -1,1 +1,1 @@
-student mng
+student mng sys
